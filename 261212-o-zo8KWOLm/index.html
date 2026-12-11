@@ -1,0 +1,438 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex,nofollow"><title>가젯서울 오버나이트 12/12(토)</title><style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      border-radius: 0;
+    }
+
+    html {
+      background: #000000;
+      color: #f2f2f2;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #000000;
+      color: #f2f2f2;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 20px 18px 64px;
+    }
+
+    header {
+      padding: 0 0 20px;
+      margin: 0 0 40px;
+      border-bottom: 1px solid #2e2e2e;
+    }
+
+    header h1 {
+      margin: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      line-height: 1.25;
+      white-space: nowrap;
+    }
+
+    header h1 .date {
+      font-size: 14px;
+      font-weight: 400;
+      color: #9a9a9a;
+      font-variant-numeric: tabular-nums;
+    }
+
+    section + section {
+      margin-top: 56px;
+    }
+
+    /* 12/11 보스 「레이어링을 잘 해야 돼」: 갈래(큰 글자·굵은 위 줄) > 소식 제목 > 설명(회색) 세 층 */
+    section h2 {
+      margin: 0 0 20px;
+      padding: 12px 0 0;
+      border-top: 3px solid #f2f2f2;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #ffffff;
+      line-height: 1.25;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      margin: 18px 0 0;
+      border-top: 1px solid #2e2e2e;
+    }
+
+    .hero-tile {
+      padding: 12px 0 12px;
+      border-bottom: 1px solid #2e2e2e;
+    }
+
+    .hero-tile:nth-child(odd) {
+      padding-right: 12px;
+      border-right: 1px solid #2e2e2e;
+    }
+
+    .hero-tile:nth-child(even) {
+      padding-left: 14px;
+    }
+
+    .hero-name {
+      font-size: 12px;
+      color: #8a8a8a;
+    }
+
+    .hero-val {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #ffffff;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.2;
+    }
+
+    .hero-chg {
+      font-size: 14px;
+      color: #d4d4d4;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hero-bars {
+      margin: 18px 0 0;
+    }
+
+    .hero-bars .semis-chart {
+      margin: 0;
+    }
+
+    .semi-zero {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background: #404040;
+    }
+
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 16px;
+      margin: 16px 0 0;
+      font-size: 13px;
+    }
+
+    .toc a {
+      color: #cfcfcf;
+      text-decoration: none;
+      border-bottom: 1px solid #555555;
+    }
+
+    .market-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      margin: 0 0 22px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .market-table caption {
+      caption-side: top;
+      text-align: left;
+      font-size: 12px;
+      font-weight: 600;
+      color: #888888;
+      padding: 0 0 6px;
+      border-bottom: 1px solid #2e2e2e;
+    }
+
+    .market-table td {
+      padding: 7px 0;
+      border-bottom: 1px solid #1c1c1c;
+      font-size: 13.5px;
+      line-height: 1.35;
+      vertical-align: middle;
+    }
+
+    .market-table tbody tr:last-child td {
+      border-bottom: 1px solid #2e2e2e;
+    }
+
+    .market-table .m-name {
+      width: 46%;
+      color: #d4d4d4;
+      text-align: left;
+      padding-right: 8px;
+    }
+
+    .market-table .m-val {
+      width: 30%;
+      color: #f2f2f2;
+      text-align: right;
+      padding-right: 10px;
+    }
+
+    .market-table .m-chg {
+      width: 24%;
+      color: #d4d4d4;
+      text-align: right;
+    }
+
+    .semis-chart {
+      margin: 0 0 22px;
+      padding: 0 0 12px;
+      border-bottom: 1px solid #2e2e2e;
+    }
+
+    .semi-row {
+      display: grid;
+      grid-template-columns: 114px 1fr 54px;
+      align-items: stretch;
+      column-gap: 10px;
+    }
+
+    .semi-name {
+      padding: 4.5px 0;
+      font-size: 12.5px;
+      line-height: 1.3;
+      color: #d4d4d4;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .semi-track {
+      position: relative;
+      display: block;
+    }
+
+    .semi-track::before {
+      content: none;
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 75%;
+      width: 1px;
+      background: #404040;
+    }
+
+    .semi-bar {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      height: 8px;
+      background: #d4d4d4;
+    }
+
+    .semi-val {
+      padding: 4.5px 0;
+      font-size: 12.5px;
+      line-height: 1.3;
+      color: #f2f2f2;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .stories {
+      margin-top: 4px;
+    }
+
+    .story {
+      padding: 0 0 18px;
+      margin: 0 0 18px;
+      border-bottom: 1px solid #1b1b1b;
+    }
+
+    .story:last-child {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+
+    .story h3 {
+      margin: 0 0 7px;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.42;
+      letter-spacing: -0.015em;
+      color: #f5f5f5;
+    }
+
+    .story p {
+      margin: 0 0 7px;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.5;
+      letter-spacing: -0.01em;
+      color: #a6a6a6;
+    }
+
+    .story p:last-child {
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 359px) {
+      .page {
+        padding: 16px 14px 56px;
+      }
+
+      header h1 {
+        font-size: 15.5px;
+      }
+
+      .semi-row {
+        grid-template-columns: 112px 1fr 50px;
+        column-gap: 6px;
+      }
+
+      .semi-name,
+      .semi-val {
+        font-size: 11.5px;
+      }
+    }
+  
+    /* 12/11 깊이 판: 판 줄(밝게) > 칸 이름(작은 회색) > 풀이 줄 */
+    .story p.lead {
+      color: #e0e0e0;
+    }
+
+    .part {
+      margin: 12px 0 0;
+    }
+
+    .part-name {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #7a7a7a;
+      margin: 0 0 4px;
+    }
+
+    .src {
+      margin: 12px 0 0;
+      font-size: 12px;
+      color: #6f6f6f;
+    }
+
+    .src a {
+      color: #9a9a9a;
+      text-decoration: none;
+      border-bottom: 1px solid #444444;
+    }
+
+    /* 12/11 보스: 갈래 탭 줄을 위에 붙여 두고 아래만 바뀜 */
+    .tabs {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      display: flex;
+      gap: 0 18px;
+      overflow-x: auto;
+      white-space: nowrap;
+      margin: 0 -18px 0;
+      padding: 12px 18px 0;
+      background: #000000;
+      border-bottom: 1px solid #2e2e2e;
+      scrollbar-width: none;
+    }
+
+    .tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tabs button {
+      flex: none;
+      appearance: none;
+      background: none;
+      border: 0;
+      border-bottom: 2px solid transparent;
+      padding: 0 0 10px;
+      font: inherit;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #8a8a8a;
+      cursor: pointer;
+    }
+
+    .tabs button.on {
+      color: #ffffff;
+      border-bottom-color: #ffffff;
+    }
+
+    main section + section {
+      margin-top: 0;
+    }
+
+    header {
+      margin: 0;
+      padding: 0 0 4px;
+      border-bottom: 0;
+    }
+
+    .top {
+      margin: 0 0 36px;
+      padding: 0 0 20px;
+      border-bottom: 1px solid #2e2e2e;
+    }
+
+    .top {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .hero {
+      border-top: 0;
+      margin-top: 6px;
+    }
+
+    /* 12/11 보스 「반도체를 누르면 이 위에 있는 애들은 필요 없어」: 큰 숫자는 시황·매크로 탭 안에만 */
+    main section .hero {
+      margin: 0 0 18px;
+    }
+
+    main section .hero-bars {
+      margin: 0 0 22px;
+    }
+
+    .tabs {
+      margin-bottom: 24px;
+    }
+
+    /* 12/11 판 줄 묶음 > 한 줄 띄우고 풀이 문단, 소식 사이 넓게 */
+    .story {
+      padding-bottom: 28px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid #262626;
+    }
+
+    .story p.lead {
+      margin-bottom: 4px;
+      color: #e6e6e6;
+    }
+
+    .story .more {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid #1c1c1c;
+    }
+
+    .story .more p {
+      margin-bottom: 9px;
+      color: #9c9c9c;
+    }
+</style></head><body><div class="page"><header><h1><span>가젯서울 오버나이트</span><span class="date">12/12(토)</span></h1></header><nav class="tabs"><button type="button" data-k="g0">시황·매크로</button><button type="button" data-k="g1">반도체</button><button type="button" data-k="g2">AI 인프라</button><button type="button" data-k="g3">빅테크·IT</button><button type="button" data-k="g4">정책·외교·보안</button><button type="button" data-k="g5">금융·가상자산</button><button type="button" data-k="g6">산업·기업</button><button type="button" data-k="gc">기업 마감</button><button type="button" data-k="gs">일정</button></nav><main><section id="g0"><h2>시황·매크로</h2><div class="hero"><div class="hero-tile"><div class="hero-name">S&amp;P500</div><div class="hero-val">7,066.2</div><div class="hero-chg">+0.28%</div></div><div class="hero-tile"><div class="hero-name">나스닥</div><div class="hero-val">23,588</div><div class="hero-chg">+1.09%</div></div><div class="hero-tile"><div class="hero-name">필라델피아 반도체</div><div class="hero-val">9,167.8</div><div class="hero-chg">+4.24%</div></div><div class="hero-tile"><div class="hero-name">원/달러</div><div class="hero-val">1,325.2</div><div class="hero-chg">-0.32%</div></div></div><div class="hero-bars"><div class="semis-chart"><div class="semi-row"><span class="semi-name">S&amp;P500</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:55.83%"></span><span class="semi-bar" style="left:55.83%;width:2.31%"></span></span><span class="semi-val">+0.28%</span></div><div class="semi-row"><span class="semi-name">나스닥</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:55.83%"></span><span class="semi-bar" style="left:55.83%;width:8.98%"></span></span><span class="semi-val">+1.09%</span></div><div class="semi-row"><span class="semi-name">필라델피아 반도체</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:55.83%"></span><span class="semi-bar" style="left:55.83%;width:34.94%"></span></span><span class="semi-val">+4.24%</span></div><div class="semi-row"><span class="semi-name">코스피</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:55.83%"></span><span class="semi-bar" style="right:44.17%;width:55.83%"></span></span><span class="semi-val">-5.36%</span></div><div class="semi-row"><span class="semi-name">코스닥</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:55.83%"></span><span class="semi-bar" style="right:44.17%;width:36.77%"></span></span><span class="semi-val">-3.53%</span></div><div class="semi-row"><span class="semi-name">닛케이225</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:55.83%"></span><span class="semi-bar" style="right:44.17%;width:39.17%"></span></span><span class="semi-val">-3.76%</span></div></div></div><table class="market-table"><caption>지수</caption><tbody><tr><td class="m-name">S&amp;P500</td><td class="m-val">7,066.2</td><td class="m-chg">+0.28%</td></tr><tr><td class="m-name">나스닥</td><td class="m-val">23,588</td><td class="m-chg">+1.09%</td></tr><tr><td class="m-name">필라델피아 반도체</td><td class="m-val">9,167.8</td><td class="m-chg">+4.24%</td></tr><tr><td class="m-name">코스피</td><td class="m-val">5,064.3</td><td class="m-chg">-5.36%</td></tr><tr><td class="m-name">코스닥</td><td class="m-val">707.88</td><td class="m-chg">-3.53%</td></tr><tr><td class="m-name">닛케이225</td><td class="m-val">57,565</td><td class="m-chg">-3.76%</td></tr></tbody></table><table class="market-table"><caption>금리·환율·원자재</caption><tbody><tr><td class="m-name">미 10년물</td><td class="m-val">4.883%</td><td class="m-chg">-4.6bp</td></tr><tr><td class="m-name">달러인덱스</td><td class="m-val">105.51</td><td class="m-chg">-0.24%</td></tr><tr><td class="m-name">원/달러</td><td class="m-val">1,325.2</td><td class="m-chg">-0.32%</td></tr><tr><td class="m-name">WTI</td><td class="m-val">$77.01</td><td class="m-chg">-5.43%</td></tr><tr><td class="m-name">금</td><td class="m-val">$3,742.9</td><td class="m-chg">+0.75%</td></tr><tr><td class="m-name">비트코인</td><td class="m-val">$46,501</td><td class="m-chg">-1.66%</td></tr></tbody></table><div class="stories"><article class="story"><h3>미국 증시, 하루 만에 반등해 S&amp;P500 +0.28%·나스닥 +1.09%·필라델피아 반도체 +4.24% 마감</h3><p class="lead">엔비디아가 반도체주를 끌어올리며 기술주 급락이 진정</p><p class="lead">과거 하락일에 몰리던 방어주 쏠림이 목요일에는 나타나지 않아 경제 전망에 대한 의구심이 커졌다는 시사</p><p class="lead">블랙록은 이번 하락의 배경이 공황이 아니라 매수자 파업이라고 진단</p><p class="lead">웰스파고는 S&amp;P500이 7,400을 넘을 때까지 주식 매도가 이어질 것으로 전망</p><p class="lead">미 10년물 국채 금리는 4.883%로 4.6bp 하락</p><p class="lead">직전 목요일 매도세로 S&amp;P500 2.91%·나스닥 3.03%·다우 3.14% 급락한 뒤 하루 만에 반등</p><p class="lead">유럽장에서는 독일 반도체 주식이 약 3% 하락</p></article><article class="story"><h3>미 상원, 정부 셧다운 시한을 몇 시간 앞두고 예산안 처리 착수</h3><p class="lead">12/11이 예산 합의 시한이었고 표결을 거치며 의회가 셧다운 회피에 가까워짐</p></article><article class="story"><h3>WTI $77.01로 5.43% 하락, 지난 8월 이후 최저</h3><p class="lead">미 하원의 이란 전쟁 중단 결의안 통과와 네타냐후 총리 실각이 겹치며 3월부터 시장을 받친 지정학 위험 프리미엄이 일부 해소</p><p class="lead">브렌트유는 AI 불안이 이어지는 가운데 $85 아래로 내려옴</p><p class="lead">미국 일일 휘발유 평균가는 갤런당 $3.4514로 전일 $3.4631에서 하락</p><p class="lead">미 하원 결의안은 의회 승인 없는 미국·이스라엘의 대이란 전쟁 중단을 요구하며 근소한 표 차이로 통과</p><p class="lead">이스라엘은 가디 아이젠코트 전 군 참모총장이 소수정부 의회 승인을 얻어 집권</p><p class="lead">전문가들은 아이젠코트 신임 총리가 이란 공격 재개 요구에서 한발 물러설 가능성을 거론</p><p class="lead">미국 휘발유 평균가는 5년 평균 범위로 회귀했고 경유 평균가는 갤런당 $5.3377 기록</p></article><article class="story"><h3>IEA 12월 석유시장 보고서, 2027년 공급 전망을 하루 130만 배럴 낮춘 1억 690만 배럴로 제시</h3><p class="lead">2027년 공급 과잉 전망은 하루 380만 배럴에서 250만 배럴로 축소</p><p class="lead">11월 세계 석유 공급은 걸프와 러시아 에너지 시설 공격이 격화되며 하루 230만 배럴 줄어 1억 310만 배럴</p><p class="lead">걸프 수출은 하루 약 100만 배럴 줄어 1,780만 배럴로 전쟁 전보다 28% 적음</p><p class="lead">사우디 원유 생산은 하루 925만 배럴, UAE 석유 공급은 460만 배럴로 감소했고 이라크는 증산</p><p class="lead">정유 가동 제약과 난방유 재고 보충 때문에 경유는 여전히 빠듯할 수 있다는 진단</p></article><article class="story"><h3>미국, 선주들에게 호르무즈 해협 통과 유조선을 늘려 달라고 요청</h3><p class="lead">수요일 런던 비공개 회의에서 미 군·에너지 당국자들이 선주에게 더 많은 위험을 감수해 달라고 호소</p><p class="lead">미국·이란 전쟁이 10개월째이고 올해 이 해협에서 130척이 넘는 선박이 이란 공격을 받음</p><p class="lead">라이트 에너지장관은 미국이 호르무즈를 통과하는 유조선이 더 늘어나길 원한다고 발언</p><p class="lead">글로벌 에너지 공급 압박 완화를 위해 선주뿐 아니라 원자재 트레이더들에게도 통과 확대를 촉구</p><p class="lead">선박 보호를 위한 미국의 군사적 엄호 노력이 항상 성공을 거두지는 못한 상황</p></article><article class="story"><h3>정부, 석유 최고가격을 리터당 60원 내려 12일 0시부터 적용</h3><p class="lead">휘발유 1,724원, 경유 1,713원이고 다섯 차례 연속 동결 끝에 지난 6월 말 이후 약 6개월 만의 인하</p><p class="lead">12일부터 2주간 적용하고 휘발유·경유 수출 제한 한도는 각각 110%·120%로 확대</p><p class="lead">손실보전 기준을 두고 이견이 있는 가운데 상한까지 낮춰 재정·정유업계 손실 부담이 커진다는 우려</p><p class="lead">산업통상부가 11일 발표한 제13차 석유 최고가격으로 지난 3월 첫 시행 수준으로 복귀</p><p class="lead">2분기 보전액이 손실액의 30%에 불과한 데다 하락분 미반영 이익을 보전금에서 차감하는 구조</p><p class="lead">물가 억제와 재원 확보 차원에서 내년까지 연장될 가능성이 거론되며 주유소 가격은 1,700원대 전망</p></article><article class="story"><h3>연준 월러, 트럼프 대통령의 이메일을 읽고 삭제했다고 밝힘</h3><p class="lead">월러는 추가 인상을 주장</p><p class="lead">시카고 연은 굴스비 총재는 인플레이션이 악화되고 있다고 우려</p><p class="lead">리사 쿡 연준 이사 측 변호인은 백악관 청문회에서 법무부의 역할에 의문을 제기</p><p class="lead">쿡 측과 백악관은 청문회를 앞두고 증거 공유를 두고 충돌</p></article><article class="story"><h3>연준 인상 횟수를 두고 UBS와 야데니의 전망이 엇갈림</h3><p class="lead">UBS 글로벌 웰스 매니지먼트는 2027년 1월과 3월 각각 25bp씩 두 차례 인상을 예상하며 기존 전망은 3월 한 차례</p><p class="lead">야데니 리서치는 목요일 매도세가 투매 단계일 수 있어 주요 지수가 11/20 저점을 지킬 가능성이 높다고 분석</p><p class="lead">야데니는 2027년 추가 인상이 한 차례에 그치고 금리가 4.25~4.50%에서 정점을 찍을 것으로 예상</p><p class="lead">BofA 하트넷은 정책당국이 인하로 돌아서고 주식에서 대규모 자금이 빠진 뒤에야 위험자산을 사야 한다고 주장</p><p class="lead">연준의 매파적 금리 결정 뒤 목요일 장에서 S&amp;P500 2.91%·나스닥 3.03%·다우 3.14% 급락</p><p class="lead">야데니는 주가 추가 하락 가능성을 열어두면서도 광범위한 비관론과 투매가 종종 시장 바닥과 일치한다고 주장</p></article><article class="story"><h3>신현송 한국은행 총재, 주요국이 금리를 올리면 같은 속도로 올리냐는 질문에 &quot;반드시 그렇지는 않다&quot; 답변</h3><p class="lead">11일 한은·대한상의 공동세미나 대담에서 최태원 회장이 직설적으로 물어 나온 답</p><p class="lead">정책을 펴는 결기를 다지려 집무실에 호미 한 자루를 가져다 놨다고 소개</p><p class="lead">7·8월 기준금리를 연속 인상한 뒤 호미로 막을 것을 가래로 막지 말아야 한다는 호미론을 밝힌 바 있음</p><p class="lead">한은·대한상의 제5회 공동세미나 주제는 인공지능 시대와 지속 가능한 성장</p><p class="lead">신 총재는 대담에서 최태원 회장에게 집무실에 둔 호미를 직접 보여줬다고 언급</p><p class="lead">반도체 재원 지출 방향과 관련해 기업과 정부 모두 거버넌스를 적용해야 한다고 강조</p></article><article class="story"><h3>이 대통령, 코스피 5000을 임기 말에 예상했는데 너무 빨리 올라 불안하다고 발언</h3><p class="lead">산이 높으면 골이 깊고 이제 조정 국면이라고 진단하면서도 대한민국 주식시장은 여전히 저평가라고 평가</p><p class="lead">지배주주의 경영권 남용과 주가 조작에 대한 처벌이 미흡하다고 지적</p><p class="lead">조세일보가 10일 밤 보도한 발언으로 본인도 1993년 무렵부터 주식을 해 꽤 오래됐다고 언급</p><p class="lead">최근 증시 급락과 맞물려 온라인에서는 조정 국면 진단이 현실과 동떨어졌다는 반발 반응</p></article><article class="story"><h3>코스피200 야간선물 789.30으로 +2.03%, 정규장 급락 뒤 반등</h3><p class="lead">정규장에서 코스피는 5.36% 하락 마감</p><p class="lead">11일 정규장 코스피는 5,064.32로 매도 사이드카가 발동했고 코스닥도 707.88로 3.53% 하락</p><p class="lead">정규장에서 삼성전자 5.89%·SK하이닉스 8.12% 급락한 반면 로봇과 AI 개별주는 강세</p><p class="lead">야간선물 2027년 3월물은 오후 6시 768.60 저점에서 오후 8시 50분 789.35 고점까지 15.70포인트 반등</p></article><article class="story"><h3>일본은행과 영란은행, 다음 주 금리 인상 전망</h3><p class="lead">일본은행은 다음 주 예상되는 인상 이후에도 금리를 계속 올릴 수 있는 금융 여건이라고 판단</p><p class="lead">스탠다드차타드는 영란은행이 다음 주 금리를 올릴 것으로 전망</p></article><article class="story"><h3>바로팜 청약자 절반이 환매 요청</h3><p class="lead">환매청구권 종목의 80%가 공모가에 못 미침</p><p class="lead">최근 한 달 일반청약 증거금은 2조 원에 불과해 기관 수요예측 부진과 증시 하락세에 대한 경계감이 커짐</p></article><article class="story"><h3>AI 신용 우려 확산</h3><p class="lead">가장 위험한 정크본드와 가장 안전한 정크본드의 격차가 코로나 이후 최고</p><p class="lead">TD 미켈슨은 AI 신용 붕괴가 내년에 온다고 경고</p><p class="lead">사모신용은 $1,070억 규모 차환 시험대를 앞두고 있음</p><p class="lead">파이낸셜타임스가 ICE 뱅크오브아메리카 자료로 미국·유럽 BB-와 CCC 이하 정크본드 스프레드 격차를 보도</p></article></div></section><section id="g1"><h2>반도체</h2><div class="semis-chart"><div class="semi-row"><span class="semi-name">엔비디아</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:0.00%"></span><span class="semi-bar" style="left:0.00%;width:17.89%"></span></span><span class="semi-val">+1.56%</span></div><div class="semi-row"><span class="semi-name">TSMC ADR</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:0.00%"></span><span class="semi-bar" style="left:0.00%;width:23.74%"></span></span><span class="semi-val">+2.07%</span></div><div class="semi-row"><span class="semi-name">텍사스인스트루먼트</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:0.00%"></span><span class="semi-bar" style="left:0.00%;width:25.80%"></span></span><span class="semi-val">+2.25%</span></div><div class="semi-row"><span class="semi-name">램리서치</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:0.00%"></span><span class="semi-bar" style="left:0.00%;width:27.64%"></span></span><span class="semi-val">+2.41%</span></div><div class="semi-row"><span class="semi-name">퀄컴</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:0.00%"></span><span class="semi-bar" style="left:0.00%;width:27.87%"></span></span><span class="semi-val">+2.43%</span></div><div class="semi-row"><span class="semi-name">인텔</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:0.00%"></span><span class="semi-bar" style="left:0.00%;width:29.47%"></span></span><span class="semi-val">+2.57%</span></div><div class="semi-row"><span class="semi-name">AMD</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:0.00%"></span><span class="semi-bar" style="left:0.00%;width:36.12%"></span></span><span class="semi-val">+3.15%</span></div><div class="semi-row"><span class="semi-name">KLA</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:0.00%"></span><span class="semi-bar" style="left:0.00%;width:49.20%"></span></span><span class="semi-val">+4.29%</span></div><div class="semi-row"><span class="semi-name">어플라이드머티리얼즈</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:0.00%"></span><span class="semi-bar" style="left:0.00%;width:50.11%"></span></span><span class="semi-val">+4.37%</span></div><div class="semi-row"><span class="semi-name">ASML</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:0.00%"></span><span class="semi-bar" style="left:0.00%;width:60.78%"></span></span><span class="semi-val">+5.30%</span></div><div class="semi-row"><span class="semi-name">마이크론</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:0.00%"></span><span class="semi-bar" style="left:0.00%;width:75.92%"></span></span><span class="semi-val">+6.62%</span></div><div class="semi-row"><span class="semi-name">브로드컴</span><span class="semi-track" aria-hidden="true"><span class="semi-zero" style="left:0.00%"></span><span class="semi-bar" style="left:0.00%;width:100.00%"></span></span><span class="semi-val">+8.72%</span></div></div><div class="stories"><article class="story"><h3>폭스바겐, 운전 보조 등 기능을 구동할 맞춤형 칩 개발 계획</h3><p class="lead">독일 드레스덴 공장을 반도체 연구 거점으로 전환하며 협력사와 개발</p><p class="lead">블룸버그 보도에 따르면 차세대 차량에 탑재할 칩을 기술 협력사들과 공동 개발할 예정</p><p class="lead">차량 핵심 기술과 반도체 공급에 대한 자체 통제력을 높이려는 행보</p></article><article class="story"><h3>삼성전자, 아시아 테크 투어에서 2027년 HBM 비트 성장률이 전년 대비 50%를 크게 웃돌 것이라고 밝힘</h3><p class="lead">주요 고객이 요구하는 HBM4 핀 속도 11.7Gbps를 충족하는 유일한 공급사라고 자평</p><p class="lead">HBM4E 샘플은 고객 반응이 긍정적이고 2027년 하반기부터 ASIC향 HBM 수요가 크게 늘 전망</p><p class="lead">골드만삭스 아시아 테크 투어 후기에서 경쟁사 대비 높은 HBM 매출 성장을 자신</p><p class="lead">HBM4·HBM4E 평균판매단가가 의미 있게 오르며 HBM3E부터 4E까지 가격 협상과 물량 계약이 우호적</p><p class="lead">고객 반응이 긍정적인 HBM4E 샘플에는 D1c 코어 다이와 개선된 4nm 베이스 다이를 적용</p><p class="lead">단일 대형 고객 의존도를 높이기보다 ASIC향 등 고객 다변화를 추진</p></article><article class="story"><h3>SK하이닉스, 아시아 테크 투어에서 2027년 내내 D램 공급이 타이트하다고 밝힘</h3><p class="lead">2027년 D램 가격은 전년 대비 하락이 없을 것으로 보고 신규 팹 기여는 2028년부터</p><p class="lead">D램·HBM 생산능력은 2029년까지 완판이어서 과거 같은 다운사이클 가능성은 낮다고 언급</p><p class="lead">HBM4 비중은 2026년 4분기 HBM3E를 추월할 전망</p><p class="lead">골드만삭스 아시아 테크 투어 후기에서 2027년 D램 가격 상승 속도는 높은 기저 탓에 둔화될 수 있다고 언급</p><p class="lead">범용 D램 마진 역시 2027년 전년 대비 하락하지 않을 것으로 전망</p><p class="lead">HBM4 비중 확대와 우호적 가격에 힘입어 2027년 HBM 통합 평균판매단가와 마진이 의미 있게 개선될 전망</p></article><article class="story"><h3>미 ITC, 킹스턴과 레노버를 DDR5·SSD 특허 조사 대상에 올림</h3><p class="lead">DDR5와 SSD, 이를 쓰는 하위 제품이 대상이어서 메모리·PC·서버 공급망의 수입 위험이 거론</p></article><article class="story"><h3>펀다AI, 한국 메모리 업체가 낸드 장비 주문을 줄이고 일부 팹 증설을 취소하겠다고 장비 공급사에 알렸다고 봄</h3><p class="lead">1선 메모리 업체의 급격한 증설 축소는 중장기 낸드 수요에 대한 자신감 부족을 보여 준다는 해석</p><p class="lead">마이크론 실적 프리뷰에서 하이퍼스케일러 조달팀 피드백을 포함한 낸드·D램 업계 점검 결과로 제시</p></article><article class="story"><h3>한국은행, 국내 상장 AI 기업 시가총액의 88.3%가 반도체 등 컴퓨팅 부문에 몰려 있다고 분석</h3><p class="lead">AI 응용 기업은 5년간 29곳에서 124곳으로 증가</p></article></div></section><section id="g2"><h2>AI 인프라</h2><div class="stories"><article class="story"><h3>카먼 인더스트리스, 데이터센터 냉각용 열처리 장비 개발 업체로 $3.2억 조달, 기업가치 $16억</h3><p class="lead">인터라고스와 라이엇이 공동 주도했고 제인 스트리트가 투자 라운드에 참여</p></article><article class="story"><h3>골드만삭스, 시장이 AI 데이터센터 정점을 2027년으로 잘못 반영하고 있다고 지적</h3><p class="lead">11월 미국 선거 뒤 텍사스 데이터센터 모라토리엄 우려로 SOX 지수가 10월 이후 31% 급락해 과매도 구간</p><p class="lead">AI 인프라 설비투자는 2027년 $1.3조, 2028년 $2.0조로 추정</p><p class="lead">전력 기준 데이터센터 배치는 2027년 35GW에서 2028년 57GW로 늘 전망</p><p class="lead">모라토리엄은 이미 건설 중인 시설이 아니라 신규 프로젝트에 적용될 가능성이 높다고 판단</p><p class="lead">보고서에서 데이터센터 정점론은 과도하며 2027년 반도체 성장은 장비 부문이 주도할 것으로 제시</p><p class="lead">2027년 $1.3조·2028년 $2.0조 설비투자 추정치는 반도체 기업 가이던스를 바탕으로 산출</p><p class="lead">신규 프로젝트 중심 모라토리엄 전망에 따라 2027년 35GW는 위험이 낮고 2028년에도 최소 35GW 확보 예상</p></article><article class="story"><h3>전력을 신청한 텍사스 예비 데이터센터의 67%가 아직 고객을 확보하지 못함</h3><p class="lead">AI 붐 핵심 프로젝트의 재무 타당성에 대한 우려가 커짐</p></article><article class="story"><h3>대만 포천전기, 전력 용량 12GW의 신규 AI 데이터센터 프로젝트를 확보했다고 밝힘</h3><p class="lead">회사 설명 기준으로 이 용량은 스타게이트를 웃돎</p><p class="lead">포천전기는 대만 최대 중전기기 제조사로 미국 전력 인프라 현장에서 대형 프로젝트를 확보</p><p class="lead">AI 거품 붕괴 우려와 달리 전력 설비 수요는 견조하다는 맥락에서 소개된 사례</p></article></div></section><section id="g3"><h2>빅테크·IT</h2><div class="stories"><article class="story"><h3>오픈AI, 새 최상위 추론 모델 GPT-6.3 아스트라 공개</h3><p class="lead">직전 업데이트에 대한 반발이 나온 뒤 내놓은 모델</p><p class="lead">API 요금은 입력 100만 토큰당 $8, 출력 100만 토큰당 $40으로 6.2 아스트라와 같고 속도는 25% 빨라짐</p><p class="lead">플러스·프로·비즈니스 사용자에게 주는 사용량은 3배</p><p class="lead">소리와 영상을 정지 이미지와 전사본으로 나누지 않고 함께 처리해 영상 분석이 더 빠르고 저렴</p><p class="lead">코덱스와 리스폰시스 API에 지속 모드를 넣어 몇 시간, 때로는 하루 넘게 독립적으로 작업</p><p class="lead">오픈AI 준비 태세 프레임워크 평가에서 사이버보안 능력은 가장 높은 단계인 치명 문턱, AI 자기 개선은 높음 문턱에 해당</p><p class="lead">벤처비트는 네이티브 오디오·영상 이해 기능을 이번 모델의 가장 큰 아키텍처 변화로 평가</p><p class="lead">오픈AI는 모델이 더 똑똑하고 빠르며 협업에 강해졌고 영상 속 상황 파악 정보량도 늘었다고 설명</p></article><article class="story"><h3>오픈AI, 중국 본토 첫 자회사로 상하이에 공급망 관리 회사 설립</h3><p class="lead">공급망이 중국에 몰린 소비자 가전 시장으로 사업을 넓히는 행보</p><p class="lead">2025년 애플 전 디자인 책임자 조니 아이브가 세운 하드웨어 스타트업을 $65억에 인수한 바 있음</p></article><article class="story"><h3>앤트로픽 연구, 모델 7 데이터로 속도 조절이 없으면 2028년 말까지 AI가 대부분 인지 과제에서 최고의 인간을 크게 넘어설 가능성 제시</h3><p class="lead">데미스 허사비스가 인류는 특이점의 기슭에 있다고 최근 주장한 데 이어 나온 분석</p><p class="lead">함께 낸 리스크 리포트 업데이트에서 오정렬 위험은 여전히 낮음이지만 모델 7 평가 난도가 높아지며 위험도 상승</p><p class="lead">AI 연구개발 위험 등급은 불확실로 분류</p><p class="lead">직전 정기 리스크 리포트는 2026년 8월 발표</p></article><article class="story"><h3>앤트로픽 공동창업자 톰 브라운, 본인과 아내의 앤트로픽 주식을 약 2,000만 명 미국 어린이에게 기부</h3><p class="lead">트럼프 계좌를 통해 지급하며 브라운은 최고컴퓨트책임자</p></article><article class="story"><h3>앤트로픽 IPO 주관 은행 애널리스트들, 월요일 투자의견 발표 예정</h3><p class="lead">기록적 데뷔를 이끈 투자 열기가 시험대에 오름</p></article><article class="story"><h3>구글 AI 울트라, 서드파티 코딩 에이전트에서 쓸 수 있지만 사용량이 작은 별도 풀</h3><p class="lead">오픈코드·앰프·파이 같은 서드파티 코딩 에이전트에서 쓸 수 있음</p><p class="lead">$99.99 요금제는 제미나이 4 네온 API 가격 기준 약 $100어치, $199.99 요금제는 약 $200어치를 소진</p><p class="lead">안티그래비티 안에서는 같은 요금제로 월 약 $2,600과 $10,400어치를 쓸 수 있음</p><p class="lead">$200 요금제의 서드파티 풀은 $100 요금제의 2배에 그쳐 안티그래비티의 4배보다 작음</p><p class="lead">반도체·AI 분석 매체 세미애널리시스가 두 울트라 요금제의 서드파티 풀을 직접 소진해 측정한 결과</p></article><article class="story"><h3>구글, 텐서플로를 2.22 버전으로 유지보수 모드 전환</h3><p class="lead">새 생성형 AI 작업에는 케라스 3, JAX, 파이토치를 TPU에서 돌리는 토치TPU를 권장</p><p class="lead">더 레지스터는 파이토치가 10년 가까이 이어진 텐서플로와의 경쟁에서 승리했다고 해석</p></article><article class="story"><h3>넷플릭스, 폭스를 제치고 FIFA 남자 월드컵 미국 중계권 확보</h3><p class="lead">2030년과 2034년 대회가 대상</p><p class="lead">(루머) 금액은 $37.5억~$40억으로 차순위 입찰보다 $7억 높고 폭스는 2026년 대회에 $4.85억을 낸 것으로 소식통이 밝힘</p><p class="lead">(루머) 뉴욕포스트가 소식통을 인용해 보도한 내용</p><p class="lead">경쟁사 폭스는 이번 계약이 미국 내 축구의 성장세를 위험에 빠뜨린다고 반발</p></article><article class="story"><h3>세일즈포스, 이스라엘 노마 시큐리티 인수 협상 보도</h3><p class="lead">(루머) 소식통에 따르면 인수가는 $16억~$17억</p><p class="lead">(루머) 노마는 기업용 AI 시스템과 에이전트를 지키는 플랫폼을 개발하며 8200부대 출신이 창업</p></article><article class="story"><h3>팔란티어 CEO, 하나의 AI 모델이 시장을 지배하면 미국에 재앙이라며 앤트로픽을 겨냥</h3><p class="lead">단일 모델이 모든 것을 지배해서는 안 된다고 주장</p></article></div></section><section id="g4"><h2>정책·외교·보안</h2><div class="stories"><article class="story"><h3>트럼프 대통령, 네타냐후 퇴진에 &quot;때가 됐다&quot;고 발언</h3><p class="lead">목요일 저녁 인터뷰에서 이스라엘의 중대한 전환점이라고 평가</p><p class="lead">네타냐후 집권기에 이스라엘의 국제 평판이 역대 최저로 떨어졌다며 아이젠코트가 대외 관계를 개선할 것으로 기대</p><p class="lead">네타냐후와의 개인적 친분은 여전히 양호하고 아직 생소한 아이젠코트와는 관계를 새로 쌓아야 하는 상황</p><p class="lead">액시오스와의 인터뷰에서 가디 아이젠코트 신임 총리가 장기 집권한 네타냐후를 꺾은 것을 두고 나온 발언</p><p class="lead">아이젠코트가 국제사회와의 관계에서 훨씬 더 나을 것이라면서도 앞으로 지켜봐야 한다고 덧붙임</p></article><article class="story"><h3>트럼프와 푸틴, 우크라이나 휴일 휴전에 합의</h3><p class="lead">키이우에서는 차량 폭탄으로 준장 등 우크라이나 장교 3명이 사망</p><p class="lead">우크라이나 공격에 러시아 석유 생산이 급감해 정제 생산이 소련 해체 후 최저</p></article><article class="story"><h3>중국투자공사, 미국 대형 자산운용사들에 신규 대미 사모 투자 중단 통보</h3><p class="lead">중국 국부펀드의 미국 노출이 있는 신규 사모 투자를 멈추는 조치</p></article><article class="story"><h3>브라질 의회, 글로벌 매출 €7억 5,000만 이상 기업에 5% 디지털 서비스세 승인</h3><p class="lead">미국의 관세 위협에도 메타·구글 등 빅테크 열두 곳 넘게 영향을 받을 전망</p></article><article class="story"><h3>트럼프 행정부, 쿠바 지도부에 망명 압박 보도</h3><p class="lead">(루머) 뉴욕타임스가 복수 소식통을 인용해 최고위 인사들에게 튀르키예 망명을 압박한다고 보도</p><p class="lead">(루머) 대상은 디아스카넬 대통령과 라울 카스트로 전 대통령, 그의 맏손자 등 최소 3명에서 최대 6명</p><p class="lead">(루머) 거부하면 마두로 대통령 체포 때와 비슷한 군사작전 가능성을 내비쳤다고 전해짐</p><p class="lead">(루머) 쿠바 지도부는 미국이 이란 전쟁에 묶였고 군사작전에 나설 정치적 지지도 없다고 보며 최소 1명은 떠날 의향을 전달</p><p class="lead">(루머) 정권 교체를 겨냥한 조치로 올해 초 베네수엘라 마두로 대통령 체포 작전이 전례로 거론</p><p class="lead">(루머) 쿠바 지도부는 민주당의 의회 석권으로 미국 내 군사작전 지지가 없다고 보며 출국을 거부해 계획이 난관에 봉착</p></article><article class="story"><h3>해시코프, 무단 접근 뒤 HCP 테라폼 클라우드 서비스 중단</h3><p class="lead">IBM 자회사인 해시코프는 며칠 전 빌드 시스템의 악성 활동 때문에 신규 릴리스를 제한한 바 있음</p></article><article class="story"><h3>깃허브, 5월 침해로 제한적인 기업 고객 데이터가 유출됐다고 확인</h3><p class="lead">해커가 내부 저장소 약 4,300개를 복사했고 최초 보고보다 약 500개 많음</p><p class="lead">일부 저장소에서 이름·업무 연락처·계정 정보가 확인됨</p><p class="lead">제3자 보안 검토를 거쳐 복사된 내부 저장소 일부에서 기업 고객 정보 포함 사실을 확인</p></article><article class="story"><h3>영국, 여권 데이터 유출 가능성을 긴급 조사</h3><p class="lead">6개국 출입국 시스템의 결함으로 해리 왕자·샘 올트먼 등과 관련된 기록이 노출</p><p class="lead">영국 정부는 금요일 영국인 데이터가 유출됐을 가능성을 긴급 조사 중이라고 밝힘</p><p class="lead">로이터 보도에 따르면 6개국 출입국 시스템 결함으로 해리 왕자와 샘 올트먼 외에 수백만 명 이상의 기록이 노출</p></article><article class="story"><h3>기업 사이버 사고 잇따라 공개</h3><p class="lead">딜로이트 미국 급여 데이터가 9월 사이버 사고로 해킹</p><p class="lead">라이언에어, 고객 50만 명이 영향을 받은 데이터 유출을 공개</p><p class="lead">하그리브스 랜스다운 사이버 공격 뒤 경쟁사들이 보안 점검에 나섬</p></article><article class="story"><h3>삼성전자, 클라우드 업무 시스템에서 내부 문서 수천 건 유출 정황</h3><p class="lead">LG전자·LG CNS·LG에너지솔루션에 이어 삼성전자도 뚫렸다는 단독 보도</p><p class="lead">해커는 핵심 전산망이 아니라 클라우드 시스템 관리를 맡은 국내 외주 협력사를 노린 것으로 파악</p><p class="lead">유출 파일 용량은 수십 기가바이트로 추정</p><p class="lead">11일 IT조선 단독 취재로 드러났으며 유출된 자료에는 오피스 문서 등 업무용 파일이 포함</p><p class="lead">해외 반도체 전문 X 계정에도 공유되며 1만 건 넘는 조회를 기록</p></article><article class="story"><h3>미국, 일부 양자·반도체 기술에 수출 허가 요건 부과</h3><p class="lead">미 상무부 산업안보국, 특정 국가가 아닌 전 세계 모든 수출 대상국에 개별 허가 심사 적용</p><p class="lead">대형 헬륨 냉동 시스템, 극저온 칩 설계 소프트웨어, 초안정 공진기, 반도체 후면 전력 공급 기술 대상</p><p class="lead">12월 11일 공개된 잠정 최종 규칙은 12월 15일 연방관보 게재와 함께 발효 예정</p></article><article class="story"><h3>AI로 인한 사이버 위협 확대 경고 잇따름</h3><p class="lead">브래드 스미스 마이크로소프트 부회장은 AI 에이전트가 2년 전까지 국가만 갖던 공격 능력을 개인 공격자에게 준다고 지적</p><p class="lead">앤트로픽·구글·오픈AI가 사이버보안 특화 모델을 내놓은 뒤 올해 3분기 미공개 보안 취약점은 전년 동기의 3배</p><p class="lead">구글에 따르면 해커가 보안 패치가 나오기도 전에 취약점을 악용</p><p class="lead">도어대시·네슬레·NRG에너지가 12월 들어 사이버 보안 사고를 보고</p><p class="lead">호주 정부는 AI가 은행·정부기관 대상 사이버 공격 물결에 일조한다고 밝힘</p><p class="lead">앨버니지 총리는 다음 주 G20에서 AI 업계에 우려를 제기할 예정</p><p class="lead">빌 게이츠 마이크로소프트 공동창업자도 CNBC 인터뷰에서 AI 고도화로 2027년 매주 사이버 공격이 발생할 것이라고 경고</p><p class="lead">게이츠는 최근 워싱턴DC 정부 관계자들에게 기업 사업 중단 위험을 알리고 지난주 미 의회에 공개서한으로 규제를 제안</p><p class="lead">호주 당국은 은행과 정부기관을 노린 사이버 공격 물결에 대응하는 데 어려움을 겪는 상황</p></article><article class="story"><h3>미 국가안보국, AI 양자컴퓨팅이 크게 도약해 암호를 위협하고 있다고 지난주 밝힘</h3><p class="lead">(루머) 의원들이 AI의 암호 해독 능력 비공개 브리핑에 충격을 받고 국가안보국 예산 수십억 달러를 요청했다고 소식통이 밝힘</p><p class="lead">하원 임시 예산안은 국방부에 사이버보안·AI용 $20억을 배정</p><p class="lead">폴리티코 단독 보도로 전해졌으며 미 국가안보국의 CNSA 2.0 추진으로 양자내성암호 네트워킹 전환이 가속</p><p class="lead">트렌드포스는 양자내성암호 키와 서명 크기가 기존 ECC의 수십 배로 커져 메모리 수요 변화로 이어질 수 있다고 분석</p></article><article class="story"><h3>미 당국과 AI 연구소, 프런티어 연구를 기밀로 분류하는 소프트 국유화 논의</h3><p class="lead">(루머) 소식통에 따르면 상위 연구자 다수가 중국 연고·약물 사용 등으로 최고 등급 보안 인가를 받기 어려울 전망</p><p class="lead">(루머) 보안 인가 통과가 어려운 사유로 중국 연고와 약물 사용 외에 다자간 연애 생활 방식도 거론</p></article><article class="story"><h3>캘리포니아 뉴섬 주지사, 퇴임을 앞두고 올해 다섯 번째 AI 행정명령에 서명</h3><p class="lead">긴급 AI 차단 지침, RSI 모니터링 지표, 암호화 강화를 지시</p><p class="lead">폴리티코 보도에 따르면 임기 마지막 몇 주 동안 캘리포니아주의 AI 규제·안전 대응 속도를 높이려는 조치</p></article></div></section><section id="g5"><h2>금융·가상자산</h2><div class="stories"><article class="story"><h3>골드만삭스, AI 도입 효과로 주니어 뱅커 채용 축소 검토</h3><p class="lead">중앙일보 글로벌 머니 클럽의 단독 보도로 전해진 내용</p><p class="lead">해외 속보 채널에서도 AI 도입 효과에 따른 신입 인력 채용 축소 움직임으로 거론</p></article><article class="story"><h3>모건스탠리 사모대출 펀드 노스헤이븐, 4분기 환매 요청이 전 분기보다 20% 감소</h3><p class="lead">환매 요청 비율은 3분기 11.4%에서 9.1%로 하락</p><p class="lead">분기 한도가 5%라 이번 신청 물량의 약 55%만 매입될 예정이며 요청의 3분의 2 이상은 앞선 환매에서 일부만 돌려받은 투자자</p><p class="lead">목요일 투자자 서한을 통해 공개된 노스헤이븐 프라이빗 인컴 펀드의 4분기 환매 현황</p><p class="lead">올해 초 수개월간 흔들렸던 사모대출 시장이 안정을 되찾는 흐름으로 풀이되며 5% 분기 한도는 업계 표준 관행</p></article><article class="story"><h3>FDIC, 지니어스법 시행 최종 규칙 승인</h3><p class="lead">감독 대상 은행이 자회사를 통해 결제 스테이블코인을 발행할 길이 열림</p></article></div></section><section id="g6"><h2>산업·기업</h2><div class="stories"><article class="story"><h3>유럽인 5,000명 설문, 테슬라 자율주행 소프트웨어 찬성 52%·반대 33%</h3><p class="lead">6개국 대상이며 EU 각국이 곧 승인 표결을 앞둠</p></article><article class="story"><h3>미 항소법원, 넥스타·테그나 합병 동결 유지</h3><p class="lead">미 제9연방항소법원, 동결 범위를 31개 중복 시장으로 좁혀 달라는 넥스타 요청 기각</p><p class="lead">캘리포니아 등 주 법무장관 연합과 디렉TV가 지역 뉴스 경쟁 저해를 이유로 반독점 소송 제기</p><p class="lead">지난 3월 62억 달러 합병 거래 종결에도 2027년 7월 6일 본안 재판까지 경영·보도국 별도 운영 유지</p></article><article class="story"><h3>스텔란티스, 정부와 합의 뒤 캐나다 공장 매각 철회</h3><p class="lead">온타리오주 브램턴 유휴 조립공장을 캐나다 장갑차 제조사 로셸에 매각하려던 11월 계획 철회</p><p class="lead">캐나다 연방정부와 온타리오주 정부가 3년간 연 최대 1억5900만씩 총 4억7700만 캐나다달러 지원</p><p class="lead">스텔란티스와 노조 유니포가 참여한 4자 합의로 2029년 말까지 소유권 유지 및 복합 산업단지 전환 추진</p></article><article class="story"><h3>파나소닉, 핵심 경영진의 절반 가까이를 외부 인재로 채움</h3><p class="lead">창업 108년을 맞아 연공서열과 복잡한 결재 절차를 허물고 기본 경영 방침도 약 60년 만에 개정</p><p class="lead">NEC·후지쓰·히타치 등 일본 전통 대기업도 잇따라 경영 혁신에 나섬</p><p class="lead">연공서열과 결재 절차뿐 아니라 계열사 간 칸막이도 허무는 조직 개편 진행</p><p class="lead">창업자 마쓰시타 고노스케의 경영 철학에 기반한 기본 방침을 고쳐 다양한 인재 등용과 신속한 의사 결정을 강조</p><p class="lead">AI 시대에 맞춰 과거 일본 제조업 성공을 이끌던 전통 조직 운영 방식을 근본적으로 손질</p></article><article class="story"><h3>한진칼 최대주주, 호반건설 외 3인에서 조원태 외 18인으로 변경</h3><p class="lead">지분율은 변경 전 20.71%에서 변경 후 21.07%</p><p class="lead">사유는 장외매수에 따른 주식매매거래 종결이고 변경일은 12/10</p><p class="lead">시가총액은 12조 1,574억 원</p><p class="lead">11일 오후 5시 20분 제출된 최대주주 변경 공시에서 인수 목적은 경영권 영향으로 기재</p><p class="lead">지분율 격차는 0.36%포인트로 호반건설과의 지분 경쟁 구도가 이어지는 상황</p></article><article class="story"><h3>삼성중공업, 에니 모잠비크 세 번째 FLNG 입찰 개시로 3연속 수주 정조준</h3><p class="lead">에니가 로부마 분지 4광구의 세 번째 FLNG 도입을 위한 공식 입찰을 시작</p><p class="lead">삼성중공업은 1·2호기를 이미 수주</p><p class="lead">이탈리아 에너지 기업 에니가 발주하는 세 번째 FLNG 프로젝트명은 맘바 이스트</p><p class="lead">삼성중공업은 앞서 지난 1월 거제조선소에서 2호기 코랄 노르테 FLNG 진수식을 진행</p></article><article class="story"><h3>한화오션, 미 록히드마틴·그리스 오넥스 조선소와 그리스 잠수함 사업 협정</h3><p class="lead">9일 현지시간 미국 버지니아주 매너서스에서 체결</p><p class="lead">그리스 해군의 차세대 잠수함 사업과 현지 유지·보수·정비 역량 구축이 목표</p><p class="lead">3사가 지중해 해군 함정 건조·정비 허브를 구상하며 맺은 전략적 협정</p><p class="lead">그리스의 수중 방위 역량을 높이고 향후 잠수함 소요를 지원할 기회를 모색하는 내용</p></article><article class="story"><h3>이스라엘 아이언돔 레이더 제조사, 한국에 군용 레이더 생산 공장 설립 검토</h3><p class="lead">20여 년간 부품을 납품한 국내 방산업체를 기술 합작사의 최대 주주로 세웠다는 단독 보도</p><p class="lead">동남아·일본 등 아시아 시장 공략이 목적</p><p class="lead">20년 협력사인 국내 방산업체 RF모아콤과 기술 합작을 추진하며 K방산 수출 동맹을 결성</p><p class="lead">국내 레이더 생산 공장 설립을 검토해 아시아 시장 공략 거점으로 삼으려는 구상</p></article><article class="story"><h3>최태원 대한상의 회장, AI로 8시간 걸리던 일을 10~30분에 처리하면 한 회사에서 3시간, 다른 회사에서 5시간 일하는 시대가 온다고 전망</h3><p class="lead">한은·대한상의 공동세미나 대담에서 AI를 쓰면 일이 10배 바빠져 사람이 더 필요하다고 설명</p><p class="lead">아침 9시에 와서 저녁 6시에 퇴근하는 방식은 옛날 산업 현장의 이야기라고 발언</p><p class="lead">AI 수요 둔화 우려에는 결론적으로 문제가 없다는 입장</p><p class="lead">정형화된 업무는 AI가 빠르게 대체하지만 복잡한 업무는 다루는 영역이 넓어져 사람이 더 필요하다고 설명</p><p class="lead">한 직장에서 하루 8시간 일하는 대신 여러 회사에서 일하며 각각 보수를 받는 고용 체제로 바뀔 것으로 전망</p><p class="lead">인구수 비례 IT 시장 성장 공식이 깨졌으며 AI 모델 개발사와 에이전트·휴머노이드 로봇 등이 새 수요를 이끈다고 언급</p></article><article class="story"><h3>소설가 김금희, 출판사가 책에 AI 삽화를 무단 사용했다며 계약 해지 요구</h3><p class="lead">출판사는 사과한 뒤 정리 중이라며 출간 예정이라는 입장</p><p class="lead">경향신문과 중앙일보 단독 보도로 해당 작품은 김금희 작가의 에세이, 출판사는 가톨릭출판사</p><p class="lead">작가 동의 없는 AI 삽화 사용으로 출판계에 잇따르는 AI 갈등 사례로 거론</p></article></div></section><section id="gc"><h2>주요 기업 마감</h2><div class="stories"><article class="story"><p>엔비디아 $127.53 (+1.56 / -26.6 / -29.5%)</p><p>AMD $420.28 (+3.15 / -24.0 / +89.8%)</p><p>마이크론 $756.75 (+6.62 / -6.7 / +192.8%)</p><p>TSMC ADR $330.97 (+2.07 / -19.9 / +8.6%)</p><p>브로드컴 $350.80 (+8.72 / +1.6 / -13.7%)</p><p>램리서치 $182.15 (+2.41 / -22.8 / +8.0%)</p><p>KLA $142.10 (+4.29 / -11.7 / +14.0%)</p><p>어플라이드머티리얼즈 $309.87 (+4.37 / -21.6 / +14.7%)</p><p>ASML $1,313.1 (+5.30 / -14.4 / +16.9%)</p><p>인텔 $54.65 (+2.57 / -12.6 / +38.3%)</p><p>퀄컴 $155.65 (+2.43 / -11.8 / -14.1%)</p><p>텍사스인스트루먼트 $275.85 (+2.25 / -11.0 / +51.8%)</p><p>테슬라 $349.17 (+0.37 / -10.7 / -21.9%)</p><p>마이크로소프트 $439.91 (-0.38 / -15.6 / -9.0%)</p><p>애플 $338.65 (-0.81 / -4.8 / +21.8%)</p><p>아마존 $252.39 (+1.00 / -5.2 / +9.6%)</p><p>알파벳 $268.85 (-1.15 / -8.4 / -13.9%)</p><p>메타 $687.34 (+5.85 / +9.3 / +5.3%)</p></article></div></section><section id="gs"><h2>일정</h2><div class="stories"><article class="story"><p>12/14(월) G20 정상회의</p><p>12/14(월) 08:50 일본은행 단칸 12월 조사</p></article></div></section></main></div><script>(function(){var t=document.querySelectorAll('.tabs button'),s=document.querySelectorAll('main section');function go(k){for(var i=0;i<t.length;i++){var on=t[i].getAttribute('data-k')===k;t[i].className=on?'on':'';}for(var j=0;j<s.length;j++){s[j].style.display=s[j].id===k?'':'none';}window.scrollTo(0,0);}for(var i=0;i<t.length;i++){t[i].onclick=function(){go(this.getAttribute('data-k'));};}if(t.length)go(t[0].getAttribute('data-k'));})();</script></body></html>
